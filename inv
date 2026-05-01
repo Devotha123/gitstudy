@@ -1,0 +1,12 @@
+
+pwd 
+uname -r 
+ls cpu
+lsblk
+nproc
+cat /etc/os-release
+uptime
+top
+date
+cal
+whoami
